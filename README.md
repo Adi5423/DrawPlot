@@ -237,14 +237,6 @@ DrawPlot is intentionally modular:
 
 This makes it an excellent foundation for personal study tools, teaching tools, and on‑device AI visualization systems.
 
-If you extend the project, follow the same pattern:
-
-* Define a JSON schema
-* Ask the model to output ONLY that JSON
-* Build a renderer for the new layout
-
-This architecture scales infinitely with your creativity.
-
 ---
 
 ## License
